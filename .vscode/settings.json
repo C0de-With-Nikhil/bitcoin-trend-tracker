@@ -1,0 +1,4 @@
+{
+  "python.defaultInterpreterPath": "/home/nikhil/coding/bitcoin-trend-tracker/bitenv/bin/python",
+  "python.terminal.activateEnvironment": true
+}

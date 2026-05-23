@@ -1,0 +1,9 @@
+# Ignore environment and password files
+.env
+bitenv/
+venv/
+__pycache__/
+
+# Ignore massive datasets
+*.csv
+btcusd_1-min_data.csv
